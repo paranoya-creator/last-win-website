@@ -17,3 +17,27 @@
 .security-card p{color:#a3a6b8;font-size:13px;line-height:1.8;margin:0}
 .security-note{margin:22px 0 0;color:#777b91;font-size:11px;line-height:1.7;text-align:center}
 @media(max-width:760px){.security-grid{grid-template-columns:1fr}.security-card{min-height:0}.security{padding-top:30px}}
+
+/* Last Win black and steel visual identity */
+:root{--bg:#050607;--panel:#101316;--text:#f1f3f4;--muted:#9ba3a9;--purple:#aeb8bf;--cyan:#d0d6da;--line:rgba(185,197,205,.2)}
+body{background:#050607;color:#f1f3f4}
+.ambient-one,.ambient-two{background:#87939b;opacity:.045}
+.topbar{background:rgba(5,6,7,.94)}
+.brand b,.brand-mark,.language-wrap,.eyebrow,.pulse{color:#c3cbd0}
+.brand-mark{border-color:#69757d;box-shadow:0 0 18px #aab4bb18}
+.language-wrap{border-color:#465057}
+.hero-grid,.about-grid{background-image:linear-gradient(rgba(185,197,205,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(185,197,205,.045) 1px,transparent 1px)}
+.eyebrow-line{background:linear-gradient(90deg,#aeb8bf,transparent)}
+.pulse{background:#c3cbd0;box-shadow:0 0 12px #c3cbd055}
+.hero h1 span,.section h2 em,.about h2 em,.mission h2 em,.charity h2 em{background:linear-gradient(100deg,#f1f3f4,#aab4bb 65%,#68747c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.primary-btn{background:linear-gradient(110deg,#c7cfd4,#707b82);color:#090b0d;box-shadow:0 10px 34px #aeb8bf18}
+.orb-core{background:radial-gradient(circle at 35% 30%,#f0f2f3,#aeb8bf 24%,#59636a 55%,#111619 76%);box-shadow:0 0 75px #aeb8bf24,inset -20px -20px 50px #090b18}
+.orb-ring{border-color:rgba(185,197,205,.28)}.ring-two{border-color:#c5cdd333}
+.node{color:#cbd1d5}.node-icon{background:radial-gradient(circle at 35% 25%,#343b40,#111518 72%);border-color:#78858d;box-shadow:0 0 22px #aeb8bf12,inset 0 0 18px #aeb8bf0d}
+.node:hover,.node.active{filter:drop-shadow(0 0 12px #c5cdd055)}.node.active .node-icon{border-color:#d5dce0;box-shadow:0 0 25px #c5cdd033}
+.triangle-lines path{stroke:#aab5bc55}.triangle-lines .inner-line{stroke:#d0d6da38}
+.triangle-center{border-color:#aeb8bf55;background:#111619e8;box-shadow:0 0 40px #aeb8bf12}.triangle-center span{color:#e1e5e8}.triangle-center small{color:#89949b}
+.category-panel{border-color:#39434a;background:linear-gradient(145deg,#151a1e,#0c1012)}.category-panel:before{background:#b3bec510}
+.panel-icon{background:#aeb8bf18;color:#d4dadd}.panel-footer{border-color:#ffffff16}
+.about-visual{background:radial-gradient(circle at 50% 50%,#343b40 0,#171c20 37%,#0a0d0f 75%);border-color:#3a444a}.about-monogram{color:#d8dde0;text-shadow:0 0 55px #b8c2c933}.about-monogram span{color:#89959c}
+.mission{background:linear-gradient(110deg,#111619,#0d1114 55%,#080b0d)}
