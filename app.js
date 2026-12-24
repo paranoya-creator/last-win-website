@@ -16,4 +16,4 @@ function showCategory(key,focus=true){activeCategory=key;const dict=translations
 document.querySelectorAll(".node").forEach(node=>node.addEventListener("click",()=>showCategory(node.dataset.category)));
 langSelect.addEventListener("change",()=>setLanguage(langSelect.value));
 document.getElementById("year").textContent=new Date().getFullYear();
-langSelect.value="auto";setLanguage("auto");
+let savedChoice="auto";try{savedChoice=localStorage.getItem("lastwin-language")||"auto"}catch{}langSelect.value=savedChoice;setLanguage(savedChoice);langSelect.addEventListener("change",()=>{try{localStorage.setItem("lastwin-language",langSelect.value)}catch{}});
