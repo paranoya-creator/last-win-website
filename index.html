@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080910">
+  <meta name="description" content="Last Win — международная технологическая компания. Цифровые продукты, игры, безопасность и инновационные проекты.">
+  <title>Last Win — Technology without limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Last Win home"><span class="brand-mark">LW</span><span>LAST <b>WIN</b></span></a>
+    <nav class="desktop-nav"><a href="#ecosystem" data-i18n="nav_projects">Проекты</a><a href="#about" data-i18n="nav_about">О компании</a><a href="#mission" data-i18n="nav_mission">Миссия</a></nav>
+    <label class="language-wrap"><span class="globe">◎</span><select id="language" aria-label="Choose language"><option value="auto">Auto</option><option value="ru">Русский</option><option value="en">English</option><option value="uz">O‘zbekcha</option><option value="nl">Nederlands</option><option value="tr">Türkçe</option></select></label>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-grid"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">INDEPENDENT TECHNOLOGY ECOSYSTEM</span></div>
+        <h1>Beyond<br><span>the ordinary.</span></h1>
+        <p class="hero-copy" data-i18n="hero_copy">Создаём технологии, цифровые продукты и проекты, которые открывают новые возможности.</p>
+        <a class="primary-btn" href="#ecosystem"><span data-i18n="explore">Исследовать экосистему</span><span>↗</span></a>
+      </div>
+      <div class="hero-orb" aria-hidden="true"><div class="orb-core"></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb-ring ring-three"></div><span class="orb-label">LAST WIN / 01</span></div>
+      <div class="hero-bottom"><span>EST. FOR WHAT'S NEXT</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section ecosystem" id="ecosystem">
+      <div class="section-head"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="ecosystem_tag">OUR UNIVERSE</span></div><h2 data-i18n="ecosystem_title">Экосистема <em>Last Win</em></h2></div><p data-i18n="ecosystem_copy">Шесть направлений. Единое видение. Выбери направление, чтобы узнать больше.</p></div>
+      <div class="ecosystem-layout">
+        <div class="triangle-stage">
+          <svg class="triangle-lines" viewBox="0 0 600 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M300 28 L565 455 L35 455 Z"/><path d="M300 28 L300 455 M165 241 L435 241 M165 241 L435 241" class="inner-line"/></svg>
+          <button class="node node-games" data-category="games"><span class="node-icon">✳</span><span data-i18n="games">Игры</span></button>
+          <button class="node node-vpn" data-category="vpn"><span class="node-icon">◈</span><span>VPN</span></button>
+          <button class="node node-antivirus" data-category="antivirus"><span class="node-icon">⬡</span><span data-i18n="antivirus">Антивирус</span></button>
+          <button class="node node-systems" data-category="systems"><span class="node-icon">⌘</span><span data-i18n="systems">Системы</span></button>
+          <button class="node node-telegram" data-category="telegram"><span class="node-icon">➤</span><span data-i18n="telegram">Telegram-боты</span></button>
+          <button class="node node-other" data-category="other"><span class="node-icon">✧</span><span data-i18n="other">Другие проекты</span></button>
+          <div class="triangle-center"><span>LW</span><small>ECOSYSTEM</small></div>
+        </div>
+        <aside class="category-panel" id="category-panel" aria-live="polite">
+          <div class="panel-index">01 / 06</div><div class="panel-icon" id="panel-icon">✳</div>
+          <h3 id="panel-title" data-i18n="select_title">Выбери направление</h3>
+          <p id="panel-description" data-i18n="select_copy">Нажми на одну из шести категорий на схеме, чтобы открыть описание направления и его продукты.</p>
+          <div class="panel-footer"><span data-i18n="coming_soon">ССЫЛКИ НА ПРОДУКТЫ ПОЯВЯТСЯ ЗДЕСЬ</span><span>↗</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-visual"><div class="about-grid"></div><div class="about-monogram">LW<span>.</span></div><div class="visual-caption">THINK / BUILD / EVOLVE</div></div>
+      <div class="about-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="about_tag">WHO WE ARE</span></div><h2 data-i18n="about_title">Технологии,<br><em>объединённые целью.</em></h2><p data-i18n="about_text">Last Win — международная технологическая компания, объединяющая разработку программного обеспечения, игровые проекты, цифровые системы и решения в области информационной безопасности.</p><p data-i18n="about_text2">Мы развиваем собственные продукты и инициативы в технологиях, цифровых сервисах, творческих индустриях и других перспективных направлениях.</p></div>
+    </section>
+
+    <section class="mission" id="mission"><div class="mission-inner"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="mission_tag">OUR PURPOSE</span></div><h2 data-i18n="mission_title">Создавать полезное.<br><em>Менять возможное.</em></h2><p data-i18n="mission_text">Наша цель — разрабатывать доступные, надёжные и качественные решения, которые помогают людям, бизнесу и обществу двигаться вперёд.</p><div class="mission-values"><div><b>01</b><span data-i18n="value_innovation">Инновации</span></div><div><b>02</b><span data-i18n="value_security">Безопасность</span></div><div><b>03</b><span data-i18n="value_impact">Позитивное влияние</span></div></div></div></section>
+
+    <section class="charity section"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="impact_tag">BEYOND BUSINESS</span></div><h2 data-i18n="impact_title">Технологии<br><em>с человеческим смыслом.</em></h2></div><p data-i18n="impact_text">Last Win стремится поддерживать благотворительные и гуманитарные инициативы, направленные на помощь людям и развитие общества по всему миру.</p></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">LW</span><span>LAST <b>WIN</b></span></a><span data-i18n="footer_note">Создаём то, что будет иметь значение.</span><span>© <span id="year"></span> LAST WIN</span></footer>
+</body></html>
