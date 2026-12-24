@@ -16,7 +16,7 @@ Responsive multilingual landing page for the Last Win technology ecosystem.
 3. Select `paranoya-creator/last-win-website`.
 4. Framework preset: **None**.
 5. Build command: leave empty.
-6. Build output directory: `/`.
+6. Build output directory: `.` (the repository root).
 7. Save and deploy.
 
 Every push to the connected branch will trigger a new deployment.
