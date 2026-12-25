@@ -57,3 +57,23 @@ body{background:#050607;color:#f1f3f4}
 .profile-columns p{font-size:14px}
 @media(max-width:850px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.portfolio-grid,.profile-columns{grid-template-columns:1fr}.portfolio-card{min-height:210px}.portfolio{padding-top:75px}}
+
+/* Editorial founder statement — monochrome steel */
+.founder-note{position:relative;overflow:hidden;padding:clamp(78px,11vw,150px) clamp(24px,9vw,135px);background:radial-gradient(ellipse at 82% 18%,#252c31 0,transparent 38%),linear-gradient(135deg,#090b0d,#111619 58%,#07090a);border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12}
+.founder-note:before{content:"LW";position:absolute;right:-.04em;top:-.28em;font:700 clamp(220px,38vw,560px)/1 var(--display);letter-spacing:-.13em;color:#ffffff04;pointer-events:none}
+.founder-note-inner{position:relative;z-index:1;max-width:920px;margin:auto}
+.founder-note .eyebrow{color:#c1cbd1}
+.quote-mark{height:80px;margin-top:24px;font:150px/.9 Georgia,serif;color:#84929a;opacity:.65}
+.founder-note h2{max-width:700px;font:600 clamp(38px,6vw,72px)/1.04 var(--display);letter-spacing:-.065em;margin:8px 0 34px;color:#f0f3f5}
+.founder-note h2 em{font-style:normal;color:#aab5bc}
+.founder-note blockquote{margin:0;max-width:790px;padding-left:clamp(18px,3vw,34px);border-left:1px solid #78868e}
+.founder-note blockquote p{font-size:clamp(15px,1.5vw,18px);line-height:1.95;color:#c0c8cd;margin:0 0 22px}
+.founder-note blockquote p:first-child{color:#f0f3f5;font-size:clamp(17px,1.8vw,21px)}
+.founder-signature{display:flex;align-items:center;gap:14px;margin:36px 0 0 34px;color:#e3e8eb;font:600 11px var(--display);letter-spacing:.2em}
+.founder-signature i{height:1px;width:42px;background:#7d8a91}
+.founder-signature small{font:11px var(--font);letter-spacing:.04em;color:#8f9ba2}
+@media(max-width:600px){.founder-note{padding:82px 23px}.founder-note:before{top:-.06em;right:-.12em;font-size:260px}.quote-mark{height:62px;font-size:120px}.founder-note blockquote{padding-left:17px}.founder-note blockquote p{line-height:1.8}.founder-signature{margin-left:17px;flex-wrap:wrap}}
+/* Keep all interactive and decorative elements in the steel palette */
+.security-heading h2 em{background:linear-gradient(100deg,#eef2f4,#9ba8af);-webkit-background-clip:text;background-clip:text;color:transparent}
+.security-symbol{background:#aeb8bf18;color:#d4dadd}
+.security-card:after{background:#aeb8bf10}
