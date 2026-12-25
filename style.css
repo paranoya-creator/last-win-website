@@ -71,7 +71,7 @@ body{background:#050607;color:#f1f3f4}
 .founder-note blockquote p:first-child{color:#f0f3f5;font-size:clamp(17px,1.8vw,21px)}
 .founder-signature{display:flex;align-items:center;gap:14px;margin:36px 0 0 34px;color:#e3e8eb;font:600 11px var(--display);letter-spacing:.2em}
 .founder-signature i{height:1px;width:42px;background:#7d8a91}
-.founder-signature small{font:11px var(--font);letter-spacing:.04em;color:#8f9ba2}
+.founder-signature small{margin-left:8px;font:11px var(--font);letter-spacing:.04em;color:#8f9ba2}
 @media(max-width:600px){.founder-note{padding:82px 23px}.founder-note:before{top:-.06em;right:-.12em;font-size:260px}.quote-mark{height:62px;font-size:120px}.founder-note blockquote{padding-left:17px}.founder-note blockquote p{line-height:1.8}.founder-signature{margin-left:17px;flex-wrap:wrap}}
 /* Keep all interactive and decorative elements in the steel palette */
 .security-heading h2 em{background:linear-gradient(100deg,#eef2f4,#9ba8af);-webkit-background-clip:text;background-clip:text;color:transparent}
